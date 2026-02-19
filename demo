@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  height: 60px;
+  align-items: center;
+  background-color: rgba(62, 6, 64, 0.139);
+  backdrop-filter: blur(25px);
+  backdrop-filter: saturation(180px);
+  position: fixed;
+  width: 100%;
+}
+
+.navli {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 60px;
+  padding: 20px;
+}
+
+.li {
+  text-decoration: none;
+  color: aliceblue;
+  font-family: sans-serif;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 5px;
+  transition: all ease 0.3s;
+}
+.li:hover {
+  background: linear-gradient(hsl(300, 21%, 63%), rgb(221, 169, 169, 0.3));
+}
+
+.head {
+  color: red;
+  font-size: 30px;
+  font-family: sans-serif;
+  font-weight: 900;
+}
+
+.name {
+  margin-top: 500px;
+}
+
+
+ .card2 {
+  background: rgba(255, 255, 255, 0.12); /* glass */
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  height: 470px;
+  width: 330px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.45),
+    inset 0 0 10px rgba(255, 255, 255, 0.12);
+  color: #f5f3ff;
+  transition: 0.35s ease;
+}
+
+.card2:hover {
+  transform: translateY(-6px);
+  box-shadow: 0px 0px 20px hsla(0, 0%, 97%, 0.41);
+} 
+
+/* .btn_card {
+  height: 30px;
+  width: 120px;
+  background: linear-gradient(15deg, #360552, #a79fc0);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(165, 129, 229, 0.45);
+} */
+
+/* .card1 {
+  
+  height: 470px;
+  width: 330px;
+  background-color: rgba(255, 255, 255, 0.09);
+  backdrop-filter: blur(85px);
+  backdrop-filter: saturation(180px);
+  border-radius: 14px;
+  transition: all ease 0.3s;
+}
+
+.card1:hover {
+  box-shadow: 0px 0px 20px hsla(0, 0%, 97%, 0.41);
+  transform: translateY(10px);
+} */
